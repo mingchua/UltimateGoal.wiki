@@ -19,6 +19,7 @@ Besides the 3 components above, the following programming will be needed:
 * Recognizing navigation target on perimeter wall (photos)
 * Localization: understanding where is the robot at any given time
   * Configure road-runner (this repo is forked from road-runner-quickstart, which contains instructions)
+
 [teleop]
 * Field relative navigation
 * Other helpful functions to help driver
