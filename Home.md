@@ -3,7 +3,7 @@ Welcome to the Team Sigma UltimateGoal wiki!
 # High Level Overview
 
 ## Robot components
-There are 3 main parts for the robot:
+There are 4 main parts for the robot:
 * [drive train]
 * [Shooter/indexer]: hold rings and shoot
 * [Intake/transfer]: take rings from the ground and transfer to indexer
